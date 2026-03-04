@@ -1,0 +1,8 @@
+{
+  "name": "token-destroyer",
+  "author": "Yuniko",
+  "type": "commonjs",
+  "dependencies": {
+    "djs-selfbot-v13": "^3.7.13"
+  }
+}
